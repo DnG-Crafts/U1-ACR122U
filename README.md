@@ -14,7 +14,13 @@ The original version provided by <a href=https://github.com/paxx12>paxx12</a> do
 
 The extended firmware adds many features and fixes which you can read about <a href=https://snapmakeru1-extended-firmware.pages.dev/>HERE</a>
 
+<br>
 
+[![https://www.youtube.com/watch?v=enRbmfpgYnw](https://img.youtube.com/vi/enRbmfpgYnw/0.jpg)](https://www.youtube.com/watch?v=enRbmfpgYnw)
+
+https://www.youtube.com/watch?v=enRbmfpgYnw<br>
+
+<br><br>
 
 # RFID Tags
 
