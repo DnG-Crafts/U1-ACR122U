@@ -158,10 +158,12 @@ class ACR122UReader:
             self._notify(channel, ACR122U_CARD_READ_ERR)
 
     def _notify(self, ch, res, c_type=0, data=None):
-        if self._cb:
+        if self._cb and data is not None and len(data) >= 8:
             self.reactor.register_async_callback(
                 lambda e: self._cb(ch, ACR122U_CARD_INFO_READ, res, c_type, data)
             )
+        else:    
+            logging.warning(f"ACR122U: Invalid data on channel {ch}")
 
     def request_read_card_info(self, channel):
         if 0 <= channel < ACR122U_CHANNEL_NUMS:
