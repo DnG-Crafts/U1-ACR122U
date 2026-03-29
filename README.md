@@ -35,17 +35,21 @@ The android app is available on google play<br>
 <br><br>
 
 
+# Enable ACR122u Mod
+
+To enable the mod use a web brower and navigate to `http://PRINTER-IP/firmware-config/` and you will find the `ACR122u Mod` option<br>
+<img src=https://github.com/DnG-Crafts/U1-ACR122U/blob/main/images/acr122_option.png width="70%" height="70%">
+
+<br><br>
+
+
 # Klipper settings
 
-To enable the script you need to add the following line to `printer.cfg`<br>
+These are the default config values found in `/extended/mods/acr122u_reader.cfg`, you do not need to modify these unless there is an issue.
 
 ```
 [acr122u_reader]
-```
 
-You only need the above line but optional variables can be added.
-
-```
 
 # this value is in minutes for the script to hold the last tapped tag in memory
 # if a tag is loaded in memory and you tap a new tag the new tag will be held in memory
