@@ -37,7 +37,7 @@ The android app is available on google play<br>
 
 # Enable ACR122u Mod
 
-To enable the mod use a web brower and navigate to `http://PRINTER-IP/firmware-config/` and you will find the `ACR122u Mod` option<br>
+To enable the mod use a web brower and navigate to `http://PRINTER-IP/firmware-config/` and you will find the `ACR122u Mod` option<br><br>
 <img src=https://github.com/DnG-Crafts/U1-ACR122U/blob/main/images/acr122_option.png width="70%" height="70%">
 
 <br><br>
