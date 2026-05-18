@@ -9,7 +9,7 @@ This is useful if you want to use dry boxes to hold the filament instead of the 
 <br><br>
 
 
-To use this you must install this version of the <a href=https://github.com/DnG-Crafts/SnapmakerU1-Extended-Firmware/releases>extended firmware</a><br>
+To use this you must install this version of the <a href=https://github.com/DnG-Crafts/U1-ACR122U/releases>extended firmware</a><br>
 The original version provided by <a href=https://github.com/paxx12>paxx12</a> does not have the edits required to run this script.<br>
 
 The extended firmware adds many features and fixes which you can read about <a href=https://snapmakeru1-extended-firmware.pages.dev/>HERE</a>
@@ -30,7 +30,7 @@ App to write rfid tags for the U1:  <a href=https://github.com/DnG-Crafts/U1-RFI
 <br>
 
 The android app is available on google play<br>
-<a href="https://play.google.com/store/apps/details?id=dngsoftware.u1rfid&hl=en"><img src=https://github.com/DnG-Crafts/U1-Ace/blob/main/images/gp.webp width="20%" height="20%"></a>
+<a href="https://play.google.com/store/apps/details?id=dngsoftware.u1rfid&hl=en"><img src=https://github.com/DnG-Crafts/U1-ACR122U/blob/main/images/gp.webp width="20%" height="20%"></a>
 
 <br><br>
 
